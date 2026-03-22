@@ -1,0 +1,13 @@
+# Synth config
+# channel = 1-16 (MIDI channel)
+# shape   = sine | square | sawtooth | triangle | pwm
+# adsr    = organ | piano | pad | pluck | drums
+# effects = comma separated list of: reverb, delay, distortion, volume
+
+channel 1  shape pwm  adsr pluck    effects delay
+channel 2  shape sine   adsr piano    effects delay
+channel 3  shape square  adsr pluck    effects delay, reverb
+
+# Global settings
+bpm 140 
+output_folder output
